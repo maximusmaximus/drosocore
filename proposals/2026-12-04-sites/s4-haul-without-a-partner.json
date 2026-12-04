@@ -1,0 +1,22 @@
+{
+  "op": "propose",
+  "day": "2026-12-04-sites",
+  "slot": 4,
+  "kind": "retire",
+  "title": "haul without a partner",
+  "body": "Pair-haul stalls a loaded fly until someone stands nearby. Solo hauls finish the shift. Retire it.",
+  "sponsor": "Stellar",
+  "branch": "proposal/2026-12-04-sites-s4-haul-without-a-partner",
+  "visual": {
+    "glowAdd": 0,
+    "extraModules": 0,
+    "prop": "none",
+    "gear": "none",
+    "roleId": "builder",
+    "tint": null,
+    "site": null,
+    "rule": "pair-haul",
+    "strip": "none"
+  },
+  "landsOn": "main-only-if-merged"
+}
