@@ -1,0 +1,22 @@
+{
+  "op": "propose",
+  "day": "2026-12-04-sites",
+  "slot": 2,
+  "kind": "location",
+  "title": "vacuum manifold",
+  "body": "A manifold west of the vessel so the turbo and the beamline share one dry header.",
+  "sponsor": "Plasma",
+  "branch": "proposal/2026-12-04-sites-s2-vacuum-manifold",
+  "visual": {
+    "glowAdd": 0.1,
+    "extraModules": 0,
+    "prop": "none",
+    "gear": "none",
+    "roleId": "vacuum",
+    "tint": null,
+    "site": "vacuum-manifold",
+    "rule": null,
+    "strip": "none"
+  },
+  "landsOn": "main-only-if-merged"
+}
