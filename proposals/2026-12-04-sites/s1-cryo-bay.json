@@ -1,0 +1,22 @@
+{
+  "op": "propose",
+  "day": "2026-12-04-sites",
+  "slot": 1,
+  "kind": "location",
+  "title": "cryo bay",
+  "body": "A fill bay for dewars. Self-sustaining heat loads need helium that is already staged.",
+  "sponsor": "Quark",
+  "branch": "proposal/2026-12-04-sites-s1-cryo-bay",
+  "visual": {
+    "glowAdd": 0.1,
+    "extraModules": 0,
+    "prop": "none",
+    "gear": "none",
+    "roleId": "cryo",
+    "tint": null,
+    "site": "cryo-bay",
+    "rule": null,
+    "strip": "none"
+  },
+  "landsOn": "main-only-if-merged"
+}
